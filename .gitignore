@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.nx/
+.angular/
+
+
+
+.nx/cache
+.nx/workspace-data
+.nx/migrate-runs
+.angular
+
+__screenshots__/
